@@ -1,0 +1,9 @@
+{
+  "id": "style-hub",
+  "name": "Style Hub · 样式中枢",
+  "version": "0.2.0",
+  "minAppVersion": "1.5.0",
+  "description": "手动把主库的 Minimal 主题、CSS 片段和样式插件配置同步到其他 Obsidian 仓库。",
+  "author": "YuanMouRenYe",
+  "isDesktopOnly": true
+}

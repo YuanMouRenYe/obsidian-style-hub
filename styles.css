@@ -1,0 +1,144 @@
+.style-hub-modal {
+  min-width: 460px;
+  max-width: 620px;
+}
+
+.style-hub-muted {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+.style-hub-master {
+  font-size: 0.86em;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--background-secondary);
+  word-break: break-all;
+  margin-bottom: 14px;
+}
+
+.style-hub-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 12px 0 16px;
+}
+
+.style-hub-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  background: var(--background-secondary);
+  cursor: pointer;
+}
+
+.style-hub-row:hover {
+  border-color: var(--interactive-accent);
+}
+
+.style-hub-row input[type="checkbox"] {
+  margin-top: 3px;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+
+.style-hub-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.style-hub-top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.style-hub-name {
+  font-weight: 600;
+  color: var(--text-normal);
+}
+
+.style-hub-path {
+  margin-top: 3px;
+  font-size: 0.82em;
+  color: var(--text-muted);
+  word-break: break-all;
+}
+
+.style-hub-badge {
+  font-size: 0.78em;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--background-modifier-hover);
+  color: var(--text-muted);
+}
+
+.style-hub-badge.is-empty,
+.style-hub-badge.is-unmatched,
+.style-hub-badge.is-outdated {
+  color: var(--text-warning);
+}
+
+.style-hub-badge.is-legacy {
+  color: var(--text-accent);
+}
+
+.style-hub-badge.is-latest {
+  color: var(--text-success);
+}
+
+.style-hub-badge.is-error,
+.style-hub-badge.is-missing {
+  color: var(--text-error);
+}
+
+.style-hub-empty {
+  padding: 18px;
+  text-align: center;
+  color: var(--text-muted);
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: 10px;
+}
+
+.style-hub-error {
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: var(--text-error);
+  background: var(--background-secondary);
+  margin-bottom: 10px;
+}
+
+.style-hub-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+.style-hub-results {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.style-hub-result {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--background-secondary);
+  line-height: 1.5;
+}
+
+.style-hub-result.is-ok {
+  color: var(--text-success);
+}
+
+.style-hub-result.is-fail {
+  color: var(--text-error);
+}
